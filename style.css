@@ -1,0 +1,370 @@
+/* Reset defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: 70px;   /* space for fixed header */
+    padding-bottom: 60px; /* space for fixed footer */
+    background: #f9f9f9;
+}
+
+/* Header (Fixed) */
+header {
+    background: #2b2a2a;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 10px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+}
+
+nav h1.logo {
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 8px;
+}
+
+nav ul li a.active {
+    border-bottom: 2px solid yellow;
+}
+
+/* Sections */
+.hero, .projects, .skills, .contact {
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.headshot {
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px auto; /* top=0, left/right auto for centering, bottom=15px */
+}
+
+
+.project-card {
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid #ccc;
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.company-logo {
+    width: 170px;
+    height: 150px;
+    object-fit: contain;
+    margin-right: 15px;
+}
+
+.project-content {
+    flex: 1;
+}
+
+.project-card h3 {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.project-card p strong {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.project-card ul {
+    margin-top: 8px;
+    padding-left: 20px;
+}
+
+.project-card ul li {
+    margin-bottom: 5px;
+}
+
+.skills-section {
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.skills-card {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.skills-card h2 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.skills-card ul {
+    padding-left: 20px;
+}
+
+.skills-card ul li {
+    margin-bottom: 5px;
+}
+
+
+/* Contact Section */
+.contact {
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #333;
+}
+
+.contact textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact button {
+    padding: 12px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact button:hover {
+    background-color: #555;
+}
+
+/* Social Links */
+.socials {
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+.socials a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.socials a:hover {
+    text-decoration: underline;
+}
+
+
+/* Footer (Fixed) */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Project Timeline card */
+section.project-timeline {
+  max-width: 720px;
+  margin: 1.25rem auto;
+  padding: 1.25rem 1.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+  border: 1px solid rgba(99, 102, 241, 0.06); /* subtle outline */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Heading */
+section.project-timeline h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.75rem 0;
+  color: #0f172a;
+  letter-spacing: -0.2px;
+}
+
+/* Paragraph spacing */
+section.project-timeline p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Styled download link */
+.project-timeline__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  background: linear-gradient(180deg, rgba(99,102,241,0.06), rgba(99,102,241,0.02));
+  color: #0b5fff;
+  border: 1px solid rgba(11, 95, 255, 0.12);
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+  box-shadow: 0 2px 6px rgba(11,95,255,0.04);
+}
+
+/* emoji sizing */
+.project-timeline__link .icon {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+/* Hover / focus */
+.project-timeline__link:hover,
+.project-timeline__link:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(11,95,255,0.12);
+  background: linear-gradient(180deg, rgba(99,102,241,0.10), rgba(99,102,241,0.03));
+  outline: none;
+}
+
+/* Keyboard focus visible (accessibility) */
+.project-timeline__link:focus-visible {
+  box-shadow: 0 0 0 4px rgba(11,95,255,0.12);
+}
+
+/* Make link responsive (wrap on small screens) */
+@media (max-width: 480px) {
+  section.project-timeline {
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  .project-timeline__link {
+    padding: 0.5rem;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    nav {
+        width: 90%;
+    }
+    .hero, .projects, .skills-section, .contact {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    .project-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .company-logo {
+        margin: 0 0 10px 0;
+    }
+
+    .project-content ul {
+        text-align: left;
+    }
+
+    .skills-card ul {
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 90px; /* extra space for stacked header */
+    }
+
+    nav h1.logo {
+        font-size: 1.2rem;
+    }
+
+    .headshot {
+        width: 120px;
+    }
+
+    .company-logo {
+        width: 140px;
+        height: auto;
+    }
+
+    .contact input,
+    .contact textarea,
+    .contact button {
+        font-size: 0.9rem;
+    }
+
+    footer {
+        font-size: 0.8rem;
+    }
+}
